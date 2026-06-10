@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="petals" id="petals"></div>
+
+<div id="scene1" class="scene active">
+    <div class="chibi-container">
+        <img src="images/chibi-you.png" class="chibi">
+        <img src="images/chibi-boyfriend.png" class="chibi">
+    </div>
+    <div class="speech">Hey... I just wanted you to know something important.</div>
+    <button onclick="showLetter()">❤️ Click Here</button>
+</div>
+
+<div id="scene2" class="scene">
+    <div class="letter">
+        <h2>💌 A Letter For You</h2>
+        <p id="letter-text"></p>
+        <button id="finishBtn" onclick="frogEscape()">Finish Reading</button>
+    </div>
+</div>
+
+<div id="scene3" class="scene">
+    <div id="footprints"></div>
+    <img src="images/frog.png" id="frog">
+</div>
+
+<div id="scene4" class="scene">
+    <div id="finalMessage"></div>
+</div>
+
+<div id="scene5" class="scene">
+    <div class="chibi-container">
+        <img src="images/chibi-you.png" class="chibi">
+        <img src="images/chibi-boyfriend.png" class="chibi">
+    </div>
+    <div class="speech">Mission accomplished. Please continue loving each other responsibly. 🐸❤️</div>
+    <button onclick="hug()">🤗 Hug Received</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
